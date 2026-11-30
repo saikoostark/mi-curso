@@ -1,0 +1,12 @@
+# This repository is an index for the project, not a workspace.
+# The two applications are their own repositories (see README.md);
+# keep their working copies out of this repo.
+mi-curso-backend/
+mi-curso-frontend/
+
+# Local tooling state
+.freebuff/
+
+# OS noise
+Thumbs.db
+.DS_Store
