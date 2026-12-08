@@ -74,7 +74,7 @@ everything downstream:
   (`insufficient_funds`, `already_enrolled`, …) instead of parsing prose.
 - **Uploads never pass through the API.** The client asks for a presigned PUT, uploads
   bytes directly to SeaweedFS, reports completion, and polls the asset while the worker
-  produces a 720p HLS ladder.
+  produces a 144p–4K adaptive HLS ladder (master playlist plus one rendition per rung, capped at the source height).
 
 ## What it covers
 
